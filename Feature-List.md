@@ -52,4 +52,4 @@
 
 > * ### 1. History created by purchasing.
 > * ### 2. Retrieve order history.
-> * ### NOTE: Comments would be connected to order history.
+> * ### NOTE: Comments permissions would be connected to order history.
