@@ -12,16 +12,20 @@
 > * ### 3. Update a shopping cart (add / remove items from the cart).
 > * ### 4. Delete a shopping cart.
 
-# Future Features
-
-***
-
 # Comments / Reviews (Full CRUD)
 
 > * ### 1. Create a comment / review.
 > * ### 2. Retrieve comments / reviews.
 > * ### 3. Update comments / reviews.
 > * ### 4. Delete comments / reviews.
+
+## Search
+
+> * ### 1. Search for items.
+
+# Future Features
+
+***
 
 # Categories (Full CRUD)
 
@@ -44,9 +48,8 @@
 > * ### 3. Update a wish list.
 > * ### 4. Delete a wish list.
 
+# Order History (Partial CRUD)
 
-# Bonus 
-
-## Search
-
-> * ### 1. Search for items.
+> * ### 1. History created by purchasing.
+> * ### 2. Retrieve order history.
+> * ### NOTE: Comments would be connected to order history.
